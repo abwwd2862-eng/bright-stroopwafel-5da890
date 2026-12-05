@@ -1,0 +1,17 @@
+{
+  "name": "نبض - Nabd",
+  "short_name": "نبض",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#075e54",
+  "theme_color": "#075e54",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
